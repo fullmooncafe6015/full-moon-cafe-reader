@@ -1,5 +1,5 @@
 {
-  "cover": "https://full-moon-cafe.up.railway.app/umm/vol07/cover.jpg",
+  "cover": "https://full-moon-cafe.up.railway.app/umm/vol08/cover.jpg",
   "title": "Umamusume: Pretty Derby - Umamusumeshi",
   "description": "In their daily lives, as well as their special moments, Umamusume enjoy eating \"tasty dishes\"♪",
   "artist": "Asakusa Tsukumo",
@@ -641,6 +641,32 @@
         ]
       },
       "last_updated": "1782530181"
+    },
+    "27": {
+      "title": "Chapter 27 - (Agnes Digital - Meisho Doto)",
+      "volume": "3",
+      "groups": {
+        "Full Moon Cafe": [
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/01.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/02.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/03.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/04.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/05.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/06.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/07.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/08.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/09.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/10.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/11.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/12.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/13.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/14.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/15.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/16.jpg",
+          "https://full-moon-cafe.up.railway.app/umm/vol03/ch27/17.jpg"
+        ]
+      },
+      "last_updated": "1794702637"
     },
     "28": {
       "title": "Chapter 28 - (King Halo - Kawakami Princess)",
